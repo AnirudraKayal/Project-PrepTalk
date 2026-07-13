@@ -24,23 +24,44 @@ const ReportDetails = () => {
         fetchReport();
     }, [id]);
 
-    const handleDownloadPdf = async () => {
+    const handleDownloadPdf = () => {
         setDownloading(true);
         try {
-            const res = await api.get(`/reports/${id}/pdf`, {
-                responseType: 'blob' // Important for downloading files
-            });
-            
-            // Create a blob link to download
-            const url = window.URL.createObjectURL(new Blob([res.data]));
-            const link = document.createElement('a');
-            link.href = url;
-            link.setAttribute('download', 'ATS_Optimized_Resume.pdf');
-            document.body.appendChild(link);
-            link.click();
-            link.remove();
+            const printWindow = window.open('', '_blank');
+            printWindow.document.write(`
+                <html>
+                    <head>
+                        <title>ATS Optimized Resume</title>
+                        <style>
+                            body { 
+                                font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+                                color: #333;
+                                line-height: 1.6;
+                                padding: 40px;
+                                max-width: 800px;
+                                margin: 0 auto;
+                            }
+                            h1, h2, h3 { color: #111; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+                            @media print {
+                                body { padding: 0; }
+                                @page { margin: 1in; }
+                            }
+                        </style>
+                    </head>
+                    <body>
+                        ${report.optimizedResumeHTML}
+                        <script>
+                            window.onload = () => {
+                                window.print();
+                                setTimeout(() => window.close(), 500);
+                            };
+                        </script>
+                    </body>
+                </html>
+            `);
+            printWindow.document.close();
         } catch (err) {
-            console.error("Failed to download PDF", err);
+            console.error("Failed to generate PDF", err);
         } finally {
             setDownloading(false);
         }
