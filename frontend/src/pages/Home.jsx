@@ -3,7 +3,7 @@ import { ArrowRight, FileText, CheckCircle, Brain } from 'lucide-react';
 
 const Home = () => {
     return (
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 text-center">
+        <div className="w-full max-w-[92%] mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 text-center">
             <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 text-gray-900">
                 Master Your Next Interview with <br className="hidden md:block" />
                 <span className="text-gray-900">

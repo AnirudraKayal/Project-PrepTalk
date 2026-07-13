@@ -6,8 +6,8 @@ const Navbar = () => {
     const { user, logout } = useAuth();
 
     return (
-        <nav className="glass-panel sticky top-0 z-50" style={{ background: 'rgba(215, 215, 220, 0.6)', borderColor: 'rgba(190, 190, 200, 0.5)' }}>
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav className="glass-panel sticky top-0 z-50">
+            <div className="w-full max-w-[92%] mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex items-center justify-between h-16">
                     <div className="flex items-center">
                         <Link to="/" className="text-xl font-extrabold bg-gradient-to-r from-purple-900 to-purple-600 bg-clip-text text-transparent">

@@ -76,7 +76,7 @@ const ReportDetails = () => {
     }
 
     return (
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 pb-20">
+        <div className="w-full max-w-[92%] mx-auto px-4 sm:px-6 lg:px-8 py-10 pb-20">
             <div className="flex items-center justify-between mb-8">
                 <Link to="/dashboard" className="text-gray-700 hover:text-gray-900 font-semibold flex items-center gap-2 transition-colors">
                     <ArrowLeft size={20} /> Back to Dashboard
