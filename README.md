@@ -1,6 +1,6 @@
 # PrepTalk
 
-Hey everyone! 👋 Welcome to **PrepTalk**.
+Hey everyone!  Welcome to **PrepTalk**.
 
 I built this project because I noticed how tedious it can be to manually figure out if your resume actually hits all the keywords in a job description. And let's be honest, preparing for interviews is stressful enough without guessing what they might ask you based on your background. 
 
