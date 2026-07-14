@@ -6,7 +6,7 @@ const Navbar = () => {
     const { user, logout } = useAuth();
 
     return (
-        <nav className="glass-panel sticky top-0 z-50">
+        <nav className="silver-nav sticky top-0 z-50">
             <div className="w-full max-w-[92%] mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex items-center justify-between h-16">
                     <div className="flex items-center">
